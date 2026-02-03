@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #cde5f7;
+    overflow-x: hidden;
+    
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background: linear-gradient(90deg, #008cff, #00b2ff);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slideDown 0.8s ease;
+}
+
+.logo {
+    color: rgb(249, 246, 246);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: white;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.auth a {
+    background: rgb(255, 255, 255);
+    color: #008cff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    margin-left: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.auth a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-box h2 {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.hero-box p {
+    color: #ffffff;
+}
+
+
+/* ================= CONTENT ================= */
+.section {
+    padding: 60px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.card {
+    background: rgb(173, 228, 238);
+    padding: 22px;
+    width: 260px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.4s;
+}
+
+.card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+.card  {
+            padding: 10px;
+            font-weight: bold;
+        }
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= FORM ================= */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #008cff;
+    box-shadow: 0 0 0 3px rgba(0, 140, 255, 0.2);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #ff7a00, #ff9a00);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(255, 122, 0, 0.4);
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #111;
+    color: rgb(255, 112, 112);
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes slideDown {
+    from {
+        transform: translateY(-80px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HOME HERO FIX */
+.home-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+    background-size: cover;
+    background-position: center;
+}
+
+.home-hero .hero-box {
+    color: #000;
+    max-width: 700px;
+}
+
+/* PAGE HERO COMMON */
+.page-hero {
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.buses-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
+        url("https://images.unsplash.com/photo-1509749837427-ac94a2553d0e");
+}
+
+.trains-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
+        url("https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1512787271.jpg?q=w_1110,c_fill");
+}
+
+.hotels-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
+        url("https://images.unsplash.com/photo-1566073771259-6a8506099945");
+}
+
+.holidays-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
+        url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+}
+
+.flights-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)),
+        url("https://exciting-basket-1cebec2b8a.media.strapiapp.com/airport_f9eca3c397.webp");
+}
