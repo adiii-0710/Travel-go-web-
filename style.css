@@ -244,3 +244,87 @@ footer {
     background-image: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)),
         url("https://exciting-basket-1cebec2b8a.media.strapiapp.com/airport_f9eca3c397.webp");
 }
+/* ================= MAKE MY TRIP STYLE ================= */
+
+body {
+  background: #f2f6fc;
+
+}
+
+/* HERO */
+.mmt-hero {
+  height: 75vh;
+  background: linear-gradient(180deg, #051322, #0a2540);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    background-image: url(https://www.savethestudent.org/uploads/flights.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* SEARCH CARD */
+.mmt-search-card {
+  background: rgba(255, 255, 255, 0.25);   /* transparent white */
+  backdrop-filter: blur(14px);            /* glass blur */
+  -webkit-backdrop-filter: blur(14px);    /* safari support */
+
+  width: 85%;
+  max-width: 1100px;
+  padding: 25px;
+  border-radius: 16px;
+
+  border: 1px solid rgba(255,255,255,0.35);
+
+  box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+}
+
+
+/* TABS */
+.mmt-tabs {
+  display: flex;
+  gap: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.mmt-tabs span {
+  cursor: pointer;
+  color: #555;
+  padding-bottom: 6px;
+}
+
+.mmt-tabs .active {
+  color: #008cff;
+  border-bottom: 3px solid #008cff;
+}
+
+/* FORM */
+.mmt-form {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) 1.2fr;
+  gap: 15px;
+  align-items: end;
+}
+
+.mmt-form label {
+  font-size: 13px;
+  color: #777;
+}
+
+/* BUTTON */
+.mmt-btn {
+  background: linear-gradient(90deg, #ff7a00, #ff9a00);
+  color: white;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.mmt-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(255,122,0,0.5);
+}
